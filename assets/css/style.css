@@ -312,7 +312,7 @@ html {
 /* Copyright Design */
 .copyright-text {
     font-size: 15px;
-    color: rgba(255,255,255,0.75);
+    color: #FF4D00;
     font-weight: 400;
     letter-spacing: 0.3px;
     text-align: center;
@@ -328,28 +328,28 @@ html {
 
 /* Mahakal link */
 .copyright-link {
-    color: #ffffff;
+    color: var(--primary-color);
 }
 
 .copyright-link:hover {
-    color: #ffb347;
-    text-shadow: 0 0 8px rgba(255, 179, 71, 0.4);
+    color: var(--primary-color);
+    text-shadow: 0 0 8px var(--primary-color);
 }
 
 /* Developer link */
 .developer-link {
-    color: #d4af37;
+    color: var(--primary-color);
 }
 
 .developer-link:hover {
-    color: #ffffff;
-    text-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+    color: var(--primary-color);
+    text-shadow: 0 0 10px var(--primary-color);
 }
 
 /* Divider */
 .divider {
-    margin: 0 8px;
-    color: rgba(255,255,255,0.35);
+    margin: 0 1px;
+    color: var(--primary-color);
 }
 
 /* Underline animation */
